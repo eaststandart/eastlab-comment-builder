@@ -5,7 +5,9 @@
 [![Планы развития](https://img.shields.io/badge/Планы-Roadmap-yellow.svg?style=flat-square)](ROADMAP.md)
 [![Лицензия проекта](https://img.shields.io/github/license/eaststandart/techlab-comment-builder?label=Лицензия&style=flat-square&color=teal)](LICENSE)
 
-# 💬 Система автоматизации комментариев
+<h1 align="center">
+    💬 Система автоматизации комментариев
+</h1>
 
 <p align="center"> 
     <i>An automated gateway (GitOps) for processing and publishing media comments to GitHub Discussions.</i>

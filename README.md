@@ -72,7 +72,7 @@
 <pre>
 [eaststandart.github.io]
 ├── 📂 .github/workflows/<a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/.github/workflows/comment-builder.yml">comment-builder.yml</a>  # Модуль приёма сигнала и публикации комментариев
-├── 📂 _actions/<a href="https://github.com/eaststandart/eaststandart.github.io/tree/main/_actions/comment_builder">comment_builder/</a>              # Каталог скриптов обработки и публикации комментариев
+├── 📂 _actions/<a href="https://github.com/eaststandart/eaststandart.github.io/tree/main/_actions/comment_builder">comment_builder/</a>              # Скрипты публикации комментариев
 ├── 📂 _includes/<a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/_includes/comment-builder.liquid">comment-builder.liquid</a>       # Модуль шаблона интерфейса Конструктора
 ├── 📂 _pages/<a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/_pages/comment-builder.md">comment-builder.md</a>              # Веб-страница Конструктора комментариев
 └── 📂 assets/

@@ -60,8 +60,8 @@
 
 ### Назначение подсистем
 
-* **[Сценарии автоматизации](.github/workflows/README.md)** — описание workflow `comment_builder.yml`, условий запуска, окружения и последовательности вызова диспетчера.
-* **[Управляющие скрипты Python](_actions/README.md)** — описание главного диспетчера, обработчика, анализатора, предварительной обработки манифестов, переименователя и медиакомпрессоров.
+*   **📂 [Сценарии автоматизации](.github/workflows/README.md)** — Модуль `comment-builder.yml` (обработка входящих манифестов и подготовка комплектов к передаче на сайт).
+*   **📂 [Управляющие скрипты Python](_actions/README.md)** — Главный диспетчер, обработчик, анализатор, модули предварительной обработки манифестов, переименования и сжатия медиаматериалов.
 
 ## ЧАСТЬ 2: Клиентский интерфейс и публикация (\`eaststandart.github.io\`)
 
@@ -71,39 +71,30 @@
 
 <pre>
 [eaststandart.github.io]
-├── 📂 .github/workflows/
-│   └── <a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/.github/workflows/comment-builder.yml">comment-builder.yml</a>       # Приём сигнала и запуск публикации комментариев
-├── 📂 _actions/
-│   └── <a href="https://github.com/eaststandart/eaststandart.github.io/tree/main/_actions/comment_builder/">comment_builder/</a>          # Серверные Python-модули обработки и публикации
-├── 📂 _includes/
-│   └── <a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/_includes/comment-builder.liquid">comment-builder.liquid</a>    # Шаблон разметки интерфейса
-├── 📂 _pages/
-│   └── <a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/_pages/comment-builder.md">comment-builder.md</a>        # Страница Конструктора комментариев
+├── 📂 <a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/.github/workflows/comment-builder.yml">.github/workflows/comment-builder.yml</a>  # Модуль приёма сигнала и публикации комментариев
+├── 📂 <a href="https://github.com/eaststandart/eaststandart.github.io/tree/main/_actions/comment_builder">_actions/comment_builder/</a>              # Каталог серверных скриптов обработки и публикации
+├── 📂 <a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/_includes/comment-builder.liquid">_includes/comment-builder.liquid</a>       # Модуль шаблона интерфейса Конструктора
+├── 📂 <a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/_pages/comment-builder.md">_pages/comment-builder.md</a>              # Веб-страница Конструктора комментариев
 └── 📂 assets/
-    ├── 📂 css/
-    │   └── <a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/assets/css/comment-builder.css">comment-builder.css</a>      # Стили интерфейса
-    └── 📂 js/
-        └── <a href="https://github.com/eaststandart/eaststandart.github.io/tree/main/assets/js/comment-builder/">comment-builder/</a>          # Клиентские JavaScript-модули
+    ├── 📂 <a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/assets/css/comment-builder.css">css/comment-builder.css</a>              # Модуль стилей веб-страницы Конструктора
+    └── 📂 <a href="https://github.com/eaststandart/eaststandart.github.io/tree/main/assets/js/comment-builder/">js/comment-builder/</a>                  # Каталог скриптов управления интерфейсом
 </pre>
 
 ### Автоматизация и конвейеры (GitHub Actions)
 
-*   **[`comment-builder.yml`](https://github.com/eaststandart/eaststandart.github.io/blob/main/.github/workflows/comment-builder.yml) (Приём сигнала и публикация комментариев)**
-    *   **Когда запускается:** При получении события `repository_dispatch` с типом `comment-notify`, отправленного репозиторием `eaststandart/techlab-comment-builder` после подготовки комплекта в выходном шлюзе.
-    *   **Что делает:** Загружает репозиторий сайта, настраивает Python 3.10, устанавливает библиотеку `requests` и запускает главный диспетчер `_actions/comment_builder/comment_builder.py`.
-    *   **Последовательность обработки:** Диспетчер получает комплект из `_output` буферного репозитория, загружает медиаматериалы в GitHub Attachments, выбирает форматтер по номеру Discussion и публикует комментарий. После публикации выполняются настроенные Telegram- и WhatsApp-уведомления, архивирование манифеста в `_published` репозитория Конструктора и очистка обработанного комплекта.
-    *   **Защита от параллельной работы:** Использует группу concurrency `comment-builder-receiver` с параметром `cancel-in-progress: false`. Уже запущенная обработка не отменяется при поступлении нового сигнала.
-    *   **Права и секреты:** Запрашивает разрешения `contents: write` и `discussions: write`. В окружение диспетчера передаются `GITHUB_TOKEN`, `MY_ADMIN_TOKEN`, `TELEGRAM_BOT_TOKEN`, `GREEN_API_ID` и `GREEN_API_TOKEN` из GitHub Secrets.
+*   **`comment-builder.yml` (Модуль публикации комментариев)**
+    *   **Когда запускается:** Автоматически по внешнему сигналу `comment-notify` (событие `repository_dispatch`) из буферного репозитория Конструктора.
+    *   **Что делает:** Запускает главный управляющий конвейер получения подготовленного комплекта и публикации комментария в GitHub Discussions.
 
 ### Автономные подсистемы фронтенда и бэкенда
 
-*   **[Клиентские JavaScript-модули](https://github.com/eaststandart/eaststandart.github.io/tree/main/assets/js/comment-builder/) (`assets/js/comment-builder/`)**
-    *   **Описание:** Цепочка из 16 модулей, обеспечивающая авторизацию, управление формой и черновиками, работу с текстовыми и медиаблоками, формирование Markdown-манифеста, сохранение данных и загрузку медиафайлов в буферный репозиторий.
-    *   *Подробная структура, последовательность подключения и назначение модулей приведены в [локальном README](https://github.com/eaststandart/eaststandart.github.io/blob/main/assets/js/comment-builder/README.md).*
+*   **📂 [Клиентские Java-скрипты](https://github.com/eaststandart/eaststandart.github.io/blob/main/assets/js/comment-builder/README.md) (`assets/js/comment-builder/`)**
+    *   **Описание:** Изолированная папка с цепочкой из 16 JS-модулей. Отвечает за авторизацию, управление формой и черновиками, обработку текста и медиаматериалов, формирование Markdown-манифеста и отправку комплекта в буферный репозиторий.
+    *   *Подробная спецификация работы каждого JS-файла находится в локальном README внутри этой папки.*
 
-*   **[Серверные Python-модули](https://github.com/eaststandart/eaststandart.github.io/tree/main/_actions/comment_builder/) (`_actions/comment_builder/`)**
-    *   **Описание:** Подсистема получения и проверки подготовленных комплектов, загрузки медиаматериалов, выбора форматтера и публикации комментариев в GitHub Discussions. Также выполняет настроенные уведомления, архивирование манифестов и очистку обработанных данных.
-    *   *Подробная архитектура конвейера и спецификация модулей приведены в [локальном README](https://github.com/eaststandart/eaststandart.github.io/blob/main/_actions/comment_builder/README.md).*
+*   **📂 [Скрипты публикации комментариев](https://github.com/eaststandart/eaststandart.github.io/blob/main/_actions/comment_builder/README.md) (`_actions/comment_builder/`)**
+    *   **Описание:** Автономная серверная подсистема на Python, координирующая получение и проверку подготовленных комплектов, загрузку медиаматериалов и публикацию комментариев в GitHub Discussions, а также отправку уведомлений и обработку завершённых комплектов.
+    *   *Подробная техническая документация логики конвейера и работы модулей находится в локальном README внутри этой папки.*
 
 ### Системные модули разметки и стилей
 

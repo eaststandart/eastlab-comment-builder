@@ -101,7 +101,7 @@
 *   **[`comment-builder.md`](https://github.com/eaststandart/eaststandart.github.io/blob/main/_pages/comment-builder.md) (Веб-страница Конструктора комментариев)**
     *   **Назначение:** Определяет страницу Конструктора в Jekyll, подключает шаблон интерфейса и индивидуальные стили, а также содержит инструкцию для преподавателей по получению доступа и настройке GitHub-токена.
 
-*   **[`comment-builder.liquid`](https://github.com/eaststandart/eaststandart.github.io/blob/main/_includes/comment-builder.liquid) (Модуль шаблона интерфейса Конструктора)**
+*   **[`comment-builder.liquid`](https://github.com/eaststandart/eaststandart.github.io/blob/main/_includes/comment-builder.liquid) (Модуль шаблона интерфейса Конструктора комментариев)**
     *   **Назначение:** Формирует HTML-разметку интерфейса: блок авторизации, параметры комментария, выбор черновиков, текстовые и медиаблоки, элементы сохранения и публикации, а также регламент работы с Конструктором.
 
 *   **[`comment-builder.css`](https://github.com/eaststandart/eaststandart.github.io/blob/main/assets/css/comment-builder.css) (Модуль стилей веб-страницы Конструктора комментариев)**

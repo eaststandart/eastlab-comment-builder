@@ -7,7 +7,7 @@ timestamp: 1795262400
 published: true
 title: ""
 teacher: "eaststandart"
-tg_public_notify: 
+tg_public_notify: ["-1002555901754_38g"]
 tg_personal_id: ["511009121"]
 wa_personal_id: 
 ---

@@ -63,7 +63,7 @@
 *   **📂 [Сценарии автоматизации](.github/workflows/README.md)** — Модуль `comment-builder.yml` (обработка входящих манифестов и подготовка комплектов к передаче на сайт).
 *   **📂 [Управляющие скрипты Python](_actions/README.md)** — Главный диспетчер, обработчик, анализатор, модули предварительной обработки манифестов, переименования и сжатия медиаматериалов.
 
-## ЧАСТЬ 2: Клиентский интерфейс и публикация (\`eaststandart.github.io\`)
+## ЧАСТЬ 2: Клиентский интерфейс и публикация (`eaststandart.github.io`)
 
 Основной сайт обеспечивает создание комментариев через веб-интерфейс, получение подготовленных комплектов из буферного репозитория и их публикацию в GitHub Discussions. В этой части описаны компоненты клиентского интерфейса и серверной обработки, расположенные в репозитории сайта.
 
@@ -71,13 +71,13 @@
 
 <pre>
 [eaststandart.github.io]
-├── 📂 <a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/.github/workflows/comment-builder.yml">.github/workflows/comment-builder.yml</a>  # Модуль приёма сигнала и публикации комментариев
-├── 📂 <a href="https://github.com/eaststandart/eaststandart.github.io/tree/main/_actions/comment_builder">_actions/comment_builder/</a>              # Каталог серверных скриптов обработки и публикации
-├── 📂 <a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/_includes/comment-builder.liquid">_includes/comment-builder.liquid</a>       # Модуль шаблона интерфейса Конструктора
-├── 📂 <a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/_pages/comment-builder.md">_pages/comment-builder.md</a>              # Веб-страница Конструктора комментариев
+├── 📂 .github/workflows/<a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/.github/workflows/comment-builder.yml">comment-builder.yml</a>  # Модуль приёма сигнала и публикации комментариев
+├── 📂 _actions/<a href="https://github.com/eaststandart/eaststandart.github.io/tree/main/_actions/comment_builder">comment_builder/</a>              # Каталог скриптов обработки и публикации комментариев
+├── 📂 _includes/<a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/_includes/comment-builder.liquid">comment-builder.liquid</a>       # Модуль шаблона интерфейса Конструктора
+├── 📂 _pages/<a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/_pages/comment-builder.md">comment-builder.md</a>              # Веб-страница Конструктора комментариев
 └── 📂 assets/
-    ├── 📂 <a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/assets/css/comment-builder.css">css/comment-builder.css</a>              # Модуль стилей веб-страницы Конструктора
-    └── 📂 <a href="https://github.com/eaststandart/eaststandart.github.io/tree/main/assets/js/comment-builder/">js/comment-builder/</a>                  # Каталог скриптов управления интерфейсом
+    ├── 📂 css/<a href="https://github.com/eaststandart/eaststandart.github.io/blob/main/assets/css/comment-builder.css">comment-builder.css</a>            # Модуль стилей веб-страницы Конструктора
+    └── 📂 js/<a href="https://github.com/eaststandart/eaststandart.github.io/tree/main/assets/js/comment-builder/">comment-builder/</a>                # Каталог скриптов управления интерфейсом
 </pre>
 
 ### Автоматизация и конвейеры (GitHub Actions)

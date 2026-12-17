@@ -57,7 +57,7 @@
 
 ### Результаты обработки медиаматериалов
 
-Анализатор возвращает диспетчеру один из трех статусов:
+Для результатов обработки медиаматериалов анализатор возвращает диспетчеру один из трех статусов:
 
 * **`SUCCESS` (Успешная обработка)**
   * **Логика работы:** Комплект успешно подготовлен и перенесен в `_output/`. Диспетчер фиксирует готовый комплект в Git и запускает `comment-notify`.
@@ -73,52 +73,61 @@
 Схема показывает порядок вызова Python-модулей и переходы между этапами обработки. Повторный запуск выполняется только для `manifest-analyzer.py`.
 
 ```text
-[GitHub Actions] ──► [comment_builder.py] ──► [comment_processor.py] ──┐
-                       Главный диспетчер                               │
-                                                                       │
-                                                                       ▼
-[comment_processor.py] ◄── [comment_builder.py] ◄── [manifest_processor.py]
-          │                  Git commit/push             Предварительная
-          │                    изменений                   обработка
-          │
-          ▼
-[manifest-analyzer.py] ──────────► [comment_renamer.py] ──────────► [manifest_frontmatter.py]
-Анализ и подготовка комплекта   Стандартизация имен файлов            Обработка frontmatter 
-                                                                                │
-                                                                                │
-                                                                                │
-                        ┌──── Обработка вложений по типу файла ◄────────────────┘
-                        │      
-          ┌─────────────┴──────────────┐
-          ▼                            ▼
-[media_compressor_photo.py] [media_compressor_video.py]
-      Фото → WebP                  Видео → WebM
-          └─────────────┬──────────────┘
-                        │
-                        ▼
-               Проверка результата
-                        │
-          ┌─────────────┼──────────────┐
-          ▼             ▼              ▼
-        Успех     FILE_CORRUPTED     RETRY ──► [comment_builder.py] ──► [comment_processor.py]
-          │        Остановка                                                     │
-          ▼        без повторов                                                  ▼
-       [_output/]                                                       [manifest-analyzer.py]
-          │                                                                      │
-          ▼                                                                      ▼
-   [comment_builder.py]                                                   Повторный запуск
-   Git commit/push готового комплекта                                    До 4 запусков всего
-                                                                      Паузы: 60 / 180 / 300 сек.
-          │
-          ▼
-     [comment-notify]
-Уведомление репозитория eaststandart.github.io
-          │
-          ▼
-   Ожидание очистки _output/
-          │
-          ▼
-   Следующий комплект из _input/
+[GitHub Actions] ──► [comment_builder.py] ──► [comment_processor.py]
+                       Главный диспетчер               │
+                                                       ▼
+                                      [manifest_processor.py]
+                                        Предварительная обработка
+                                                       │
+                                                       ▼
+                                      [comment_builder.py]
+                                         Git commit/push
+                                                       │
+                                                       ▼
+                                      [comment_processor.py]
+                                                       │
+                                                       ▼
+                                      [manifest-analyzer.py]
+                                        Анализ и подготовка комплекта
+                                                       │
+                                                       ▼
+                                      [comment_renamer.py]
+                                        Стандартизация имен файлов
+                                                       │
+                                                       ▼
+                                      [manifest_frontmatter.py]
+                                        Обработка Front Matter
+                                                       │
+                                                       ▼
+                                [Обработка вложений по очереди]
+                                  Выбор компрессора по типу файла:
+                                  Фото → media_compressor_photo.py → WebP
+                                  Видео → media_compressor_video.py → WebM
+                                                       │
+                                                       ▼
+                                         Проверка результата
+                                                       │
+                         ┌─────────────────────────────┼──────────────────────────┐
+                         ▼                             ▼                          ▼
+                      SUCCESS                   FILE_CORRUPTED                  RETRY
+                         │                       Остановка без                    │
+                         │                          повторов                      │
+                         ▼                                                        ▼
+                    [_output/]                                      [manifest-analyzer.py]
+                         │                                           Повторный запуск
+                         ▼                                           До 4 запусков всего
+               [comment_builder.py]                                  Паузы: 60 / 180 / 300 сек.
+               Git commit/push готового комплекта                              │
+                         │                                                     │
+                         ▼                                                     │
+                 [comment-notify]                                              │
+      Уведомление репозитория eaststandart.github.io                           │
+                         │                                                     │
+                         ▼                                                     │
+              Ожидание очистки _output/                                        │
+                         │                                                     │
+                         ▼                                                     │
+              Следующий комплект из _input/                                    │
 ```
 
 ### Примечания к последовательности

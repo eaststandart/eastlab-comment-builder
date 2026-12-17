@@ -65,23 +65,26 @@
 
 ## ЧАСТЬ 2: Клиентский интерфейс и публикация (`eaststandart.github.io`)
 
-Основной сайт отвечает за интерфейс создания комментариев, прием материалов из веб-формы, получение готового комплекта из буферного репозитория и публикацию текста и медиаматериалов в GitHub Discussions.
+Основной сайт обеспечивает создание комментариев через веб-интерфейс, получение подготовленных комплектов из буферного репозитория и их публикацию в GitHub Discussions.
 
-### Два способа отправки
+### Основные компоненты
 
-* **Веб-форма:** автор заполняет форму на сайте и отправляет манифест с вложениями в `_input/` репозитория конструктора комментариев.
-* **Obsidian:** автор подготавливает Markdown-манифест и связанные файлы, после чего отправляет комплект в репозиторий обычным Git push.
+* **`_includes/comment-builder.liquid`** — HTML-разметка веб-интерфейса и подключение клиентских скриптов.
+* **[`assets/js/comment-builder/`](https://github.com/eaststandart/eaststandart.github.io/tree/main/assets/js/comment-builder/)** — JavaScript-модули формы: авторизация, черновики, работа с текстом и медиаматериалами, формирование и отправка манифеста.
+* **[`_actions/comment_builder/`](https://github.com/eaststandart/eaststandart.github.io/tree/main/_actions/comment_builder/)** — серверные Python-модули получения и проверки комплектов, подготовки публикации и отправки комментариев в Discussions.
+* **[`.github/workflows/comment-builder.yml`](https://github.com/eaststandart/eaststandart.github.io/blob/main/.github/workflows/comment-builder.yml)** — запуск серверной обработки после получения события `comment-notify` от буферного репозитория.
 
+### Архитектура конвейера обработки
 
-### Автоматизация Конструктора комментариев
+1. **Подготовка комплекта:** веб-интерфейс формирует Markdown-манифест и отправляет его в `_input/` буферного репозитория; затем загружает связанные медиафайлы и при необходимости обновляет манифест. Альтернативный способ подготовки комплекта — Markdown-манифест и вложения из Obsidian.
+2. **Передача сигнала:** после обработки и помещения готового комплекта в `_output/` буферный репозиторий отправляет событие `comment-notify` основному сайту.
+3. **Получение и публикация:** workflow сайта запускает серверный диспетчер. Он получает комплект из буферного репозитория, подготавливает материалы и публикует комментарий в соответствующем GitHub Discussions.
 
-Приём сигнала от Конструктора комментариев выполняет workflow [comment-builder.yml](.github/workflows/comment-builder.yml). Он запускается событием `comment-notify`, которое отправляет репозиторий [techlab-comment-builder](https://github.com/eaststandart/techlab-comment-builder) после подготовки комплекта.
+### Документация компонентов
 
-### Передача готового комплекта
-
-После подготовки комплекта диспетчер сохраняет его в `_output/`, фиксирует изменения в Git и отправляет событие `comment-notify` в репозиторий основного сайта. Дальнейшее получение и публикация комплекта выполняются автоматизацией `eaststandart.github.io`.
-
-* **[Клиентские скрипты Конструктора комментариев](https://github.com/eaststandart/eaststandart.github.io/tree/main/assets/js/comment-builder/)** — JavaScript-модули веб-формы. Отвечают за авторизацию, работу с черновиками и медиаблоками, проверку данных, формирование Markdown и отправку комментария с вложениями. Подробное описание цепочки скриптов находится в [README клиентской подсистемы](https://github.com/eaststandart/eaststandart.github.io/blob/main/assets/js/comment-builder/README.md).
+* [README клиентских скриптов](https://github.com/eaststandart/eaststandart.github.io/blob/main/assets/js/comment-builder/README.md) — структура, последовательность подключения и назначение JavaScript-модулей.
+* [README серверной подсистемы](https://github.com/eaststandart/eaststandart.github.io/blob/main/_actions/comment_builder/README.md) — структура Python-модулей, архитектура обработки и логика публикации.
+* [README сценариев автоматизации сайта](https://github.com/eaststandart/eaststandart.github.io/blob/main/.github/workflows/README.md) — условия запуска и настройки workflow.
 
 ## ⚖️ Лицензирование и правообладание
 

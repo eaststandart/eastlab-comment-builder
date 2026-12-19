@@ -3,13 +3,15 @@ repo: techlab-comment-builder
 type: changelog
 description: "История значимых изменений Конструктора комментариев."
 title: Журнал изменений проекта
+last_updated: 2026-12-19
+keywords: ["project/management", "documentation"]
 ---
 
 # Журнал изменений
 
 Формат основан на [Keep a Changelog](https://keepachangelog.com).
 
-## [Unreleased]
+## [1.0.0] – 2026-12-19
 
 ### Добавлено
 
@@ -18,3 +20,7 @@ title: Журнал изменений проекта
 * **Обработка медиаматериалов:** Добавлена автоматическая оптимизация фотографий и видео.
 * **Публикация комментариев:** Реализован конвейер публикации комментариев в GitHub Discussions.
 * **Система уведомлений:** Добавлена отправка персональных и публичных уведомлений о публикации комментариев.
+
+[Страница официального релиза этой версии на GitHub](https://github.com/eaststandart/techlab-comment-builder/releases/tag/v1.0.0)
+
+[1.0.0]: https://github.com/eaststandart/techlab-comment-builder/releases/tag/v1.0.0

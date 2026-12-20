@@ -5,8 +5,8 @@ discussion_comment:
 date: 2026-10-04
 timestamp: 1797688087
 published: true
-title: ""
-teacher: "eaststandart"
+title: 
+teacher: eaststandart
 tg_public_notify: 
 tg_personal_id: 
 wa_personal_id: 
@@ -34,9 +34,9 @@ none
 
 ### Медиафайлы
 
-![[IMG_20261004_100854.jpg]]
-![[IMG_20261004_100900.jpg]]
-![[IMG_20261004_101212.jpg]]
-![[IMG_20261004_100912.jpg]]
-![[IMG_20261004_104612.jpg]]
-![[IMG_20261004_114123.jpg]]
+![[2026-10-04-1797688087_discussion_83_eaststandart_photo_01.webp]]
+![[2026-10-04-1797688087_discussion_83_eaststandart_photo_02.webp]]
+![[2026-10-04-1797688087_discussion_83_eaststandart_photo_03.webp]]
+![[2026-10-04-1797688087_discussion_83_eaststandart_photo_04.webp]]
+![[2026-10-04-1797688087_discussion_83_eaststandart_photo_05.webp]]
+![[2026-10-04-1797688087_discussion_83_eaststandart_photo_06.webp]]

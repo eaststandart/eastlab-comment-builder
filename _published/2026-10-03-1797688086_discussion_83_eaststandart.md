@@ -36,20 +36,16 @@ resource: "https://github.com/eaststandart/eaststandart.github.io/discussions/83
 ### Медиафайлы
 
 ![2026-10-03-1797691826_photo.webp|200](https://github.com/user-attachments/assets/e59cd66d-5044-4374-bac9-7fc4bc858a1b)
-![2026-10-03-1797691827_photo.webp|200](https://github.com/user-attachments/assets/18a2f424-4018-4fca-b07f-721976cb4c5f)
-![2026-10-03-1797691828_photo.webp|200](https://github.com/user-attachments/assets/03338499-cb68-4128-8eaf-9136a20c518f)
-![2026-10-03-1797691829_photo.webp|200](https://github.com/user-attachments/assets/f8d243bd-8eed-4f87-9e9c-dd8bea729255)
-![2026-10-03-1797691830_photo.webp|200](https://github.com/user-attachments/assets/f12cb8d7-1286-4286-b170-c1d8510edd60)
 
 ## 📸 Фотоматериалы
 
 ### Заголовок блока
 
-none
+🔥 Проект учебный
 
 ### Описание блока
 
-Проект: имитатор звука подскакивающего шарика
+Имитатор звука подскакивающего шарика. Схема собрана на базе советских кремниевого и германиевого транзисторов.
 
 ### Медиафайлы
 

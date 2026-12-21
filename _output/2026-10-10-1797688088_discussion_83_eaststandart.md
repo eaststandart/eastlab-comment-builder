@@ -5,8 +5,8 @@ discussion_comment:
 date: 2026-10-10
 timestamp: 1797688088
 published: true
-title: ""
-teacher: "eaststandart"
+title: 
+teacher: eaststandart
 tg_public_notify: ["-1002555901754_42"]
 tg_personal_id: 
 wa_personal_id: ["79147207794"]
@@ -36,7 +36,7 @@ wa_personal_id: ["79147207794"]
 
 ### Медиафайлы
 
-![[IMG_20261010_112521.jpg]]
+![[2026-10-10-1797688088_discussion_83_eaststandart_photo_01.webp]]
 
 ## 🎥 Видеоматериалы
 
@@ -46,7 +46,7 @@ wa_personal_id: ["79147207794"]
 
 ### Медиафайлы
 
-![[VID_20261010_112521.mp4]]
+![[2026-10-10-1797688088_discussion_83_eaststandart_video_01.webm]]
 
 ## 📸 Фотоматериалы
 
@@ -58,14 +58,14 @@ none
 
 ### Медиафайлы
 
-![[IMG_20261010_100625.jpg]]
-![[IMG_20261010_101102.jpg]]
-![[IMG_20261010_101120.jpg]]
-![[IMG_20261010_101502.jpg]]
-![[IMG_20261010_101509.jpg]]
-![[IMG_20261010_105547.jpg]]
-![[IMG_20261010_105601.jpg]]
-![[IMG_20261010_110459.jpg]]
-![[IMG_20261010_111050.jpg]]
-![[IMG_20261010_111114.jpg]]
-![[IMG_20261010_113815.jpg]]
+![[2026-10-10-1797688088_discussion_83_eaststandart_photo_02.webp]]
+![[2026-10-10-1797688088_discussion_83_eaststandart_photo_03.webp]]
+![[2026-10-10-1797688088_discussion_83_eaststandart_photo_04.webp]]
+![[2026-10-10-1797688088_discussion_83_eaststandart_photo_05.webp]]
+![[2026-10-10-1797688088_discussion_83_eaststandart_photo_06.webp]]
+![[2026-10-10-1797688088_discussion_83_eaststandart_photo_07.webp]]
+![[2026-10-10-1797688088_discussion_83_eaststandart_photo_08.webp]]
+![[2026-10-10-1797688088_discussion_83_eaststandart_photo_09.webp]]
+![[2026-10-10-1797688088_discussion_83_eaststandart_photo_10.webp]]
+![[2026-10-10-1797688088_discussion_83_eaststandart_photo_11.webp]]
+![[2026-10-10-1797688088_discussion_83_eaststandart_photo_12.webp]]

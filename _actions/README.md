@@ -5,7 +5,7 @@
 ### Структура папки
 
 ~~~text
-[techlab-comment-builder]
+[eastlab-comment-builder]
 └── _actions/
     ├── comment_builder.py          # Главный диспетчер буферного шлюза
     ├── comment_processor.py        # Последовательный запуск этапов обработки

@@ -3,8 +3,8 @@
 """
 @module  comment_processor.py
 @about   Модуль запуска специализированных этапов обработки комплектов.
-@purpose Последовательно запускает manifest_processor.py и manifest-analyzer.py для комплектов в репозитории eaststandart/techlab-comment-builder, передаёт вывод дочерних процессов и контролирует время выполнения анализатора.
-@author  TechLab
+@purpose Последовательно запускает manifest_processor.py и manifest-analyzer.py для комплектов в репозитории eaststandart/eastlab-comment-builder, передаёт вывод дочерних процессов и контролирует время выполнения анализатора.
+@author  EastLab
 @version 1.0.0
 """
 

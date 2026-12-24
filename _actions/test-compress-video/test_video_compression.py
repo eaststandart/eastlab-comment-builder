@@ -4,7 +4,7 @@
 @module  test_video_compression.py
 @about   Универсальное сравнение параметров сжатия видео.
 @purpose Запускает заданные конфигурацией режимы на 1–3 исходных файлах и формирует общий отчёт.
-@author  TechLab
+@author  EastLab
 @version 1.0.0
 """
 

@@ -5,7 +5,7 @@
 ### Структура папки
 
 ~~~text
-[techlab-comment-builder]
+[eastlab-comment-builder]
 └── .github/
     └── workflows/
         ├── README.md                 # Описание автоматизации

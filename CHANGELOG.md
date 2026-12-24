@@ -1,5 +1,5 @@
 ---
-repo: techlab-comment-builder
+repo: eastlab-comment-builder
 type: changelog
 description: "История значимых изменений Конструктора комментариев."
 title: Журнал изменений проекта
@@ -21,6 +21,6 @@ keywords: ["project/management", "documentation"]
 * **Публикация комментариев:** Реализован конвейер публикации комментариев в GitHub Discussions.
 * **Система уведомлений:** Добавлена отправка персональных и публичных уведомлений о публикации комментариев.
 
-👉 [Страница официального релиза этой версии на GitHub](https://github.com/eaststandart/techlab-comment-builder/releases/tag/v1.0.0)
+👉 [Страница официального релиза этой версии на GitHub](https://github.com/eaststandart/eastlab-comment-builder/releases/tag/v1.0.0)
 
-[1.0.0]: https://github.com/eaststandart/techlab-comment-builder/releases/tag/v1.0.0
+[1.0.0]: https://github.com/eaststandart/eastlab-comment-builder/releases/tag/v1.0.0

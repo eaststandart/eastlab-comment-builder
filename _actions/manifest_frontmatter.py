@@ -4,7 +4,7 @@
 @module  manifest_frontmatter.py
 @about   Дополнение Front Matter настройками преподавателя.
 @purpose Добавляет в метаданные готового комплекта отсутствующие настройки из _data/comment-buildere-{teacher}.yml, не изменяя существующие значения и данные комплекта.
-@author  TechLab
+@author  EastLab
 @version 1.0.0
 """
 

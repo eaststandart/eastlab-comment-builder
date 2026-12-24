@@ -1,5 +1,5 @@
 ---
-repo: techlab-comment-builder
+repo: eastlab-comment-builder
 type: roadmap
 description: "В документе описаны направления дальнейшего развития Конструктора комментариев."
 title: Дорожная карта проекта

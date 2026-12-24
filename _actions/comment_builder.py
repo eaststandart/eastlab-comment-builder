@@ -3,8 +3,8 @@
 """
 @module  comment_builder.py
 @about   Модуль диспетчера конвейера подготовки и передачи комплектов комментариев.
-@purpose Контролирует обработку комплектов в репозитории eaststandart/techlab-comment-builder, синхронизирует изменения _input и _output, запускает предварительную обработку, ожидает очистки _output и передаёт событие comment-notify репозиторию eaststandart/eaststandart.github.io.
-@author  TechLab
+@purpose Контролирует обработку комплектов в репозитории eaststandart/eastlab-comment-builder, синхронизирует изменения _input и _output, запускает предварительную обработку, ожидает очистки _output и передаёт событие comment-notify репозиторию eaststandart/eaststandart.github.io.
+@author  EastLab
 @version 1.0.0
 """
 
@@ -19,7 +19,7 @@ BUNDLE_RETRY_DELAYS_SECONDS = (60, 180, 300)
 from comment_processor import run_manifest_processor, run_manifest_analyzer
 
 SITE_API_URL = "https://api.github.com/repos/eaststandart/eaststandart.github.io/dispatches"
-CHECK_URL = "https://api.github.com/repos/eaststandart/techlab-comment-builder/contents/_output"
+CHECK_URL = "https://api.github.com/repos/eaststandart/eastlab-comment-builder/contents/_output"
 REPOSITORY_BRANCH = "main"
 OUTPUT_CHECK_INTERVAL = 60
 MAX_OUTPUT_WAIT_SECONDS = 3600
@@ -52,8 +52,8 @@ def sync_repository():
 def commit_and_push_manifest_cleanup():
     """Сохраняет изменения _input, выполненные предварительной обработкой."""
     try:
-        run_command(["git", "config", "--global", "user.name", "TechLab Comment Bot"])
-        run_command(["git", "config", "--global", "user.email", "comment-bot@techlab.local"])
+        run_command(["git", "config", "--global", "user.name", "EastLab Comment Bot"])
+        run_command(["git", "config", "--global", "user.email", "comment-bot@eastlab.local"])
         run_command(["git", "add", "_input"])
 
         diff_check = subprocess.run(["git", "diff", "--cached", "--quiet"])
@@ -76,8 +76,8 @@ def commit_and_push_manifest_cleanup():
 
 def commit_and_push_bundle(teacher_login):
     try:
-        run_command(["git", "config", "--global", "user.name", "TechLab Comment Bot"])
-        run_command(["git", "config", "--global", "user.email", "comment-bot@techlab.local"])
+        run_command(["git", "config", "--global", "user.name", "EastLab Comment Bot"])
+        run_command(["git", "config", "--global", "user.email", "comment-bot@eastlab.local"])
         run_command(["git", "add", "_input", "_output"])
 
         diff_check = subprocess.run(["git", "diff", "--cached", "--quiet"])
@@ -130,7 +130,7 @@ def wait_until_output_empty(fine_token):
         check_counter += 1
         elapsed = int(time.time() - start_time)
         print(f"\n[comment_builder] Проверка №{check_counter} (Время: {elapsed} сек.)")
-        print("[comment_builder] Делаем запрос к API techlab-comment-builder для проверки удаления файлов.")
+        print("[comment_builder] Делаем запрос к API eastlab-comment-builder для проверки удаления файлов.")
 
         if elapsed >= MAX_OUTPUT_WAIT_SECONDS:
             print("[comment_builder] Превышено максимальное время ожидания очистки _output.")

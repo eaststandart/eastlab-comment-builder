@@ -3,8 +3,8 @@
 """
 @module  media_compressor_photo.py
 @about   Модуль сжатия и преобразования графических файлов.
-@purpose Проверяет поддерживаемые форматы изображений, корректирует ориентацию и размеры фотографий и преобразует их в WebP при подготовке комплектов репозитория eaststandart/techlab-comment-builder.
-@author  TechLab
+@purpose Проверяет поддерживаемые форматы изображений, корректирует ориентацию и размеры фотографий и преобразует их в WebP при подготовке комплектов репозитория eaststandart/eastlab-comment-builder.
+@author  EastLab
 @version 1.0.0
 """
 

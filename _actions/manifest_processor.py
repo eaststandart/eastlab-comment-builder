@@ -3,8 +3,8 @@
 """
 @module  manifest_processor.py
 @about   Модуль предварительной обработки манифестов и вложений.
-@purpose Проверяет поле published в манифестах _input репозитория eaststandart/techlab-comment-builder, сохраняет манифесты и вложения готовых комплектов и черновиков, удаляет комплекты с published=delete или некорректным значением, а также бесхозные файлы.
-@author  TechLab
+@purpose Проверяет поле published в манифестах _input репозитория eaststandart/eastlab-comment-builder, сохраняет манифесты и вложения готовых комплектов и черновиков, удаляет комплекты с published=delete или некорректным значением, а также бесхозные файлы.
+@author  EastLab
 @version 1.0.0
 """
 

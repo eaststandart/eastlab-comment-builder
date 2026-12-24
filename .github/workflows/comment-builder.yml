@@ -2,11 +2,11 @@
 # @module  comment-builder.yml
 # @about   Модуль автоматизации обработки комплектов комментариев.
 # @purpose Защита от параллельного запуска процессов и вызов главного диспетчера.
-# @author  TechLab
+# @author  EastLab
 # @version 1.0.0
 # ==============================================================================
 
-name: TechLab Comment Builder
+name: EastLab Comment Builder
 
 on:
   workflow_dispatch:

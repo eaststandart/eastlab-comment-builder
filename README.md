@@ -1,9 +1,9 @@
 [![Конструктор работает](https://img.shields.io/badge/Система-работает-success.svg?style=flat-square)](https://eaststandart.github.io/comment-builder/)
-[![Текущая версия](https://img.shields.io/github/v/release/eaststandart/techlab-comment-builder.svg?label=Версия&style=flat-square&color=blue)](https://github.com/eaststandart/techlab-comment-builder/releases/latest)
+[![Текущая версия](https://img.shields.io/github/v/release/eaststandart/eastlab-comment-builder.svg?label=Версия&style=flat-square&color=blue)](https://github.com/eaststandart/eastlab-comment-builder/releases/latest)
 [![Дискуссии активны](https://img.shields.io/badge/Дискуссии-активны-red.svg?style=flat-square&logo=github)](https://github.com/eaststandart/eaststandart.github.io/discussions/)
 [![Журнал изменений](https://img.shields.io/badge/История-Changelog-orange.svg?style=flat-square)](CHANGELOG.md)
 [![Планы развития](https://img.shields.io/badge/Планы-Roadmap-yellow.svg?style=flat-square)](ROADMAP.md)
-[![Лицензия проекта](https://img.shields.io/github/license/eaststandart/techlab-comment-builder?label=Лицензия&style=flat-square&color=teal)](LICENSE)
+[![Лицензия проекта](https://img.shields.io/github/license/eaststandart/eastlab-comment-builder?label=Лицензия&style=flat-square&color=teal)](LICENSE)
 
 <h1 align="center">
     💬 Система автоматизации комментариев
@@ -17,7 +17,7 @@
 
 ### Зачем создан этот репозиторий
 
-1. **Безопасность и разграничение прав:** Авторы имеют доступ на запись только в репозиторий `techlab-comment-builder` для редактирования своих комментариев и отправки их для публикации. Доступ к основному репозиторию сайта (`eaststandart.github.io`) для них закрыт.
+1. **Безопасность и разграничение прав:** Авторы имеют доступ на запись только в репозиторий `eastlab-comment-builder` для редактирования своих комментариев и отправки их для публикации. Доступ к основному репозиторию сайта (`eaststandart.github.io`) для них закрыт.
 2. **Изоляция данных:** Исключена ситуация, когда случайное или ошибочное изменение кода сайта может привести к потере или повреждению комментариев и медиафайлов.
 
 ### Как это работает (Краткая логика системы)
@@ -30,14 +30,14 @@
 
 *Примечание: Система предотвращает одновременную обработку комплектов разных преподавателей. Одновременно работает один диспетчер, который последовательно передает комплекты в `_output/` по мере освобождения выходного шлюза.*
 
-## ЧАСТЬ 1: Серверная автоматизация (`techlab-comment-builder`)
+## ЧАСТЬ 1: Серверная автоматизация (`eastlab-comment-builder`)
 
 В этой части описаны компоненты Конструктора комментариев, которые физически находятся в открытом, но могут быть и в приватном, репозитории. Они отвечают за изолированное хранение исходных комплектов и конфигураций преподавателей, проверку манифестов и вложений, подготовку файлов к публикации, оптимизацию фотографий и видео и передачу подготовленных комплектов основному сайту.
 
 ### 📂 Структура репозитория
 
 <pre>
-[techlab-comment-builder]
+[eastlab-comment-builder]
 ├── 📂 <a href=".github/workflows/">.github/workflows/</a>    # Сценарии автоматизации GitHub Actions
 ├── 📂 <a href="_actions/">_actions/</a>             # Python-модули и инструменты тестирования обработки видео
 ├── 📂 <a href="_data/">_data/</a>                # YAML-конфигурации преподавателей
@@ -130,6 +130,6 @@
 
 Мы открыты для сотрудничества и приветствуем участие в проекте! Настройка процесса разработки, типовые задачи и алгоритм внесения правок описаны в файле [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Вы можете свободно использовать архитектуру конструктора в своих целях и адаптировать её для учебных и образовательных учреждений под свой рабочий процесс, сделав форк репозиториев фронтенда [eaststandart.github.io](https://eaststandart.github.io/) и базы данных [techlab-comment-builder](https://github.com/eaststandart/techlab-comment-builder).
+Вы можете свободно использовать архитектуру конструктора в своих целях и адаптировать её для учебных и образовательных учреждений под свой рабочий процесс, сделав форк репозиториев фронтенда [eaststandart.github.io](https://eaststandart.github.io/) и базы данных [eastlab-comment-builder](https://github.com/eaststandart/eastlab-comment-builder).
 
 **Сообщество Лаборатории приветствует развитие открытого инженерного образования и будет радо, если наши наработки помогут вашему кружку или клубу!**

@@ -6,7 +6,7 @@ date: 2026-11-21
 timestamp: 1795262400
 published: true
 title: "Полноценный тест медиаблоков"
-teacher: "TechLab"
+teacher: "EastLab"
 ---
 
 # Комментарий для публикации

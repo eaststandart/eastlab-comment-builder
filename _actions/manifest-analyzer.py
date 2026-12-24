@@ -3,8 +3,8 @@
 """
 @module  manifest-analyzer.py
 @about   Модуль проверки комплектности и подготовки медиафайлов.
-@purpose Проверяет манифесты и комплектность вложений в _input репозитория eaststandart/techlab-comment-builder, учитывает дату публикации, стандартизирует имена, сжимает фотографии в WebP и видео в WebM и переносит готовые комплекты в _output.
-@author  TechLab
+@purpose Проверяет манифесты и комплектность вложений в _input репозитория eaststandart/eastlab-comment-builder, учитывает дату публикации, стандартизирует имена, сжимает фотографии в WebP и видео в WebM и переносит готовые комплекты в _output.
+@author  EastLab
 @version 1.0.0
 """
 

@@ -30,7 +30,7 @@ resource: "https://github.com/eaststandart/eaststandart.github.io/discussions/83
 
 ### Заголовок блока
 
-🔥 Проект учебный #15
+🔥 Проект учебный #71
 
 ### Описание блока
 

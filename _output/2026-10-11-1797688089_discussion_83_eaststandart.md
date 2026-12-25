@@ -5,8 +5,9 @@ discussion_comment:
 date: 2026-10-11
 timestamp: 1797688089
 published: true
-title: ""
-teacher: "eaststandart"
+title: 
+teacher: eaststandart
+tg_public_notify: ["-1006065280837_None"]
 ---
 
 # Комментарий для публикации
@@ -33,7 +34,7 @@ teacher: "eaststandart"
 
 ### Медиафайлы
 
-![[IMG_20261011_110458.jpg]]
+![[2026-10-11-1797688089_discussion_83_eaststandart_photo_01.webp]]
 
 ## 🎥 Видеоматериалы
 
@@ -43,7 +44,7 @@ teacher: "eaststandart"
 
 ### Медиафайлы
 
-![[VID_20261011_110704.mp4]]
+![[2026-10-11-1797688089_discussion_83_eaststandart_video_01.webm]]
 
 ## 📸 Фотоматериалы
 
@@ -55,5 +56,5 @@ none
 
 ### Медиафайлы
 
-![[IMG_20261011_110746.jpg]]
-![[IMG_20261011_121930.jpg]]
+![[2026-10-11-1797688089_discussion_83_eaststandart_photo_02.webp]]
+![[2026-10-11-1797688089_discussion_83_eaststandart_photo_03.webp]]

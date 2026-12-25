@@ -122,10 +122,10 @@
 
 <div>
 <a href="ССЫЛКА_НА_ФОТО_1">
-  <img width="371" height="209" alt="" src="ССЫЛКА_НА_ФОТО_1" />
+  <img width="359" height="203" alt="" src="ССЫЛКА_НА_ФОТО_1" />
 </a>
 <a href="ССЫЛКА_НА_ФОТО_2">
-  <img width="371" height="209" alt="" src="ССЫЛКА_НА_ФОТО_2" />
+  <img width="359" height="203" alt="" src="ССЫЛКА_НА_ФОТО_2" />
 </a>
 </div>
 

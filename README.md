@@ -6,7 +6,7 @@
 [![Лицензия проекта](https://img.shields.io/github/license/eaststandart/eastlab-comment-builder?label=Лицензия&style=flat-square&color=teal)](LICENSE)
 
 <h1 align="center">
-    💬 Система автоматизации публикации комментариев
+    💬 Конструктор комментариев
 </h1>
 
 <p align="center"> 

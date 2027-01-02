@@ -10,7 +10,7 @@
 </h1>
 
 <p align="center"> 
-    <i>An automated gateway (GitOps) for processing and publishing media comments to GitHub Discussions.</i>
+    <i>An automated gateway (GitOps) for processing and publishing media comments to GitHub Discussions. Система автоматизации создания и публикации комментариев для GitHub Discussions</i>
 </p>
 
 Этот репозиторий выполняет роль изолированного буферного шлюза и сервера автоматической обработки комментариев с фотографиями и видеоматериалами для дискуссий детско-юношеского инженерного клуба во Владивостоке. Проект развернут на платформе [Творческой лаборатории познавательного развития](https://eaststandart.github.io/).

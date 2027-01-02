@@ -34,13 +34,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Comment Builder Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           token: ${{ github.token }}
           fetch-depth: 0
 
       - name: Set up Python Environment
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.10'
 
@@ -49,7 +49,7 @@ jobs:
 
       - name: Cache FFmpeg 9.0
         id: ffmpeg_cache
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: ${{ runner.temp }}/ffmpeg
           key: ${{ runner.os }}-ffmpeg-9.0.2-982-g836df4e858

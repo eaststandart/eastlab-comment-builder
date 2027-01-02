@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Установка FFmpeg
         run: |
           sudo apt-get update
@@ -36,7 +36,7 @@ jobs:
         run: python3 _actions/test-compress-video/test_video_compression.py
       - name: Сохранение результатов
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: video-compression-universal
           path: |
